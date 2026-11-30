@@ -19,7 +19,7 @@ COPY . .
 RUN cargo build --release --bin lemusic
 
 # --- Statisches ffmpeg (deutlich kleiner als das Debian-Paket) ---
-FROM mwader/static-ffmpeg:9.0.2-1 AS ffmpeg
+FROM mwader/static-ffmpeg:9.1 AS ffmpeg
 
 # --- Laufzeit-Image ---
 FROM python:3.15-slim-bookworm AS runtime
